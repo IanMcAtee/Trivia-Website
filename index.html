@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia</title>
+    <script src="./viewmodel.js" defer></script>
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+        /* Patrick Hand Font */
+       @import url('https://fonts.googleapis.com/css2?family=Handlee&display=swap');
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cara's Trivia</h1>
+        <nav>
+            <button class="header-btn">Settings</button>
+        </nav>
+    </header>
+    <main>
+        <div id="question-attributes-container">
+            <div id="category-container">
+                <h4>General Knowlege</h4>
+            </div>
+            <div id="number-container">
+                <h4>1/50</h4>
+            </div>
+            <div id="difficulty-container">
+                <h4>Easy</h4>
+            </div>
+        </div>
+        <div id="question-container">
+            <h2>Qustion</h2>
+            <h3 id="question-text"></h3>
+            <h2>Answer</h2>
+            <h3 id="answer-text">&#x2610&#x2610&#x2610&#x2610&#x2610</h3>
+            <button id="show-answer-btn" class="UI-btn">Show Answer</button>
+            <button id="next-question-btn" class="UI-btn">Next</button>
+        </div>
+    </main>
+    
+    
+</body>
+</html>
